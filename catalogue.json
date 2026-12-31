@@ -1,0 +1,44 @@
+{
+  "Name": "Tsum Tsum Scripts",
+  "Updated": "2026-12-31T05:13:28Z",
+  "Scripts": [
+    {
+      "Game": "Tsum Tsum",
+      "Name": "Tsum Tsum",
+      "Version": "87",
+      "Date": "2026-12-19 03:51:51",
+      "Hash": "ae0ac7ea7f6347a269fc4c0445caa8cf1a0bb95489a9d47d7da4a1ca714f2692",
+      "File": "https://github.com/jasoncwho/tsum/raw/main/index-v87.zip",
+      "Message": "Migrate from Robotmon",
+      "MinHost": "1.0",
+      "Versions": [
+        {
+          "Version": "87",
+          "Date": "2026-12-19 03:51:51",
+          "Hash": "ae0ac7ea7f6347a269fc4c0445caa8cf1a0bb95489a9d47d7da4a1ca714f2692",
+          "File": "https://github.com/jasoncwho/tsum/raw/main/index-v87.zip",
+          "MinHost": "1.0"
+        }
+      ]
+    },
+    {
+      "Game": "Tsum Tsum",
+      "Name": "Tsum Tsum",
+      "Version": "93.2",
+      "Date": "2026-12-24 05:13:07",
+      "Hash": "72659f37210d0ff7925e21a24399fe856ba0ad3861901ed7ff928582149db966",
+      "File": "https://github.com/jasoncwho/tsum/raw/main/index-v93.2.zip",
+      "Message": "Enhanced detection, fixed today mission, high score detection",
+      "MinHost": "1.1",
+      "Versions": [
+        {
+          "Version": "93.2",
+          "Date": "2026-12-24 05:13:07",
+          "Hash": "72659f37210d0ff7925e21a24399fe856ba0ad3861901ed7ff928582149db966",
+          "File": "https://github.com/jasoncwho/tsum/raw/main/index-v93.2.zip",
+          "MinHost": "1.1"
+        }
+      ]
+    }
+  ]
+}
