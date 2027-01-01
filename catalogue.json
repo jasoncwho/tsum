@@ -43,18 +43,18 @@
     {
       "Game": "Tsum Tsum",
       "Name": "Tsum Tsum",
-      "Version": "93.3",
-      "Date": "2026-12-31 23:29:00",
-      "Hash": "399067bd423f603bf22da8712bf6820b7f42c8df9d8d2eb0db47e547929f9ea4",
-      "File": "https://github.com/jasoncwho/tsum/raw/main/index-v93.3.zip",
+      "Version": "93.4",
+      "Date": "2027-01-01 13:32:00",
+      "Hash": "e514e4ef31a8f36b324a7811c80b995f7d06c90f1ccdccc1dd9d10418be266a3",
+      "File": "https://github.com/jasoncwho/tsum/raw/main/index-v93.4.zip",
       "Message": "Fix high score with mission dection in JP version.",
       "MinHost": "1.1",
       "Versions": [
         {
-          "Version": "93.3",
-          "Date": "2026-12-31 23:29:00",
-          "Hash": "399067bd423f603bf22da8712bf6820b7f42c8df9d8d2eb0db47e547929f9ea4",
-          "File": "https://github.com/jasoncwho/tsum/raw/main/index-v93.3.zip",
+          "Version": "93.4",
+          "Date": "2027-01-01 13:32:00",
+          "Hash": "e514e4ef31a8f36b324a7811c80b995f7d06c90f1ccdccc1dd9d10418be266a3",
+          "File": "https://github.com/jasoncwho/tsum/raw/main/index-v93.4.zip",
           "MinHost": "1.1"
         }
       ]
