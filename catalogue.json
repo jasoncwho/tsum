@@ -45,7 +45,7 @@
       "Name": "Tsum Tsum",
       "Version": "94",
       "Date": "2027-01-01 13:32:00",
-      "Hash": "736878d0ec83bc52d2f555f190fa9c308d0ca4cc1d5f92d28664e6533e5203b5",
+      "Hash": "721c6f6fc7f5a0499aeecbb461c9febaf1861b9f83b768254824e3f0bd04999b",
       "File": "https://github.com/jasoncwho/tsum/raw/main/index-v94.zip",
       "Message": "Fix plus tsum running on 1080x1920",
       "MinHost": "1.1",
@@ -53,7 +53,7 @@
         {
           "Version": "94",
           "Date": "2027-01-01 13:32:00",
-          "Hash": "736878d0ec83bc52d2f555f190fa9c308d0ca4cc1d5f92d28664e6533e5203b5",
+          "Hash": "721c6f6fc7f5a0499aeecbb461c9febaf1861b9f83b768254824e3f0bd04999b",
           "File": "https://github.com/jasoncwho/tsum/raw/main/index-v94.zip",
           "MinHost": "1.1"
         }
