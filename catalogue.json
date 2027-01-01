@@ -43,18 +43,18 @@
     {
       "Game": "Tsum Tsum",
       "Name": "Tsum Tsum",
-      "Version": "93.8",
+      "Version": "94",
       "Date": "2027-01-01 13:32:00",
-      "Hash": "5e04cde61841d4d5035e77f4355bb8d36c8814d60cf88b09eb794849e5bcada9",
-      "File": "https://github.com/jasoncwho/tsum/raw/main/index-v93.8.zip",
-      "Message": "Fix this month mission JP",
+      "Hash": "4393ed8389640af8291cd4e9ad8cdb2acde0439a61b9c2280fad77718f946d32",
+      "File": "https://github.com/jasoncwho/tsum/raw/main/index-v94.zip",
+      "Message": "Fix plus tsum running on 1080x1920",
       "MinHost": "1.1",
       "Versions": [
         {
-          "Version": "93.8",
+          "Version": "94",
           "Date": "2027-01-01 13:32:00",
-          "Hash": "5e04cde61841d4d5035e77f4355bb8d36c8814d60cf88b09eb794849e5bcada9",
-          "File": "https://github.com/jasoncwho/tsum/raw/main/index-v93.8.zip",
+          "Hash": "4393ed8389640af8291cd4e9ad8cdb2acde0439a61b9c2280fad77718f946d32",
+          "File": "https://github.com/jasoncwho/tsum/raw/main/index-v94.zip",
           "MinHost": "1.1"
         }
       ]
